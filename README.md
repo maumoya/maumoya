@@ -37,6 +37,13 @@
 <tr><td><a href="https://github.com/maumoya/LKND-ghost-text"><b>LKND&#8209;Ghost&#8209;Text</b></a></td><td>A playful creativity exercise: a new feature on top of LinkedIn, messages that self-destruct into 💬💣💨. Shows the method, not a best practice. 73 tests, 0 network calls, no passwords.</td><td align="center"><a href="https://github.com/maumoya/LKND-ghost-text/releases"><img src="https://img.shields.io/github/v/release/maumoya/LKND-ghost-text?label=release" alt="release"></a><br><br><a href="https://scorecard.dev/viewer/?uri=github.com/maumoya/LKND-ghost-text"><img src="https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fapi.securityscorecards.dev%2Fprojects%2Fgithub.com%2Fmaumoya%2FLKND-ghost-text&query=%24.score&label=OpenSSF&color=2da44e" alt="OpenSSF score"></a></td></tr>
 </table>
 
+### 🖥️ Mac tools (native, nothing installed in the system)
+
+<table>
+<tr><th align="left">Project</th><th align="left">What it does</th><th width="140">Badges</th></tr>
+<tr><td><a href="https://github.com/maumoya/Razer-Kiyo-Driver-Mac-iOS"><b>Razer&nbsp;Kiyo&nbsp;Driver for&nbsp;Mac</b></a></td><td>Razer has no Mac app for the Kiyo webcam. <code>kiyoctl</code> gives the controls back: focus, zoom, exposure, white balance and 11 more, from the command line or a menu-bar app, with settings you can save and load. A focus move lands on target 3 of 3 times in 7.8 s, 10 of 10 live checks pass on a real Kiyo, and 0 drivers or kernel extensions are installed. Also works on other UVC webcams (tested on an ASUS).</td><td align="center"><a href="https://github.com/maumoya/Razer-Kiyo-Driver-Mac-iOS/releases"><img src="https://img.shields.io/github/v/release/maumoya/Razer-Kiyo-Driver-Mac-iOS?label=release" alt="release"></a><br><br><a href="https://scorecard.dev/viewer/?uri=github.com/maumoya/Razer-Kiyo-Driver-Mac-iOS"><img src="https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fapi.securityscorecards.dev%2Fprojects%2Fgithub.com%2Fmaumoya%2FRazer-Kiyo-Driver-Mac-iOS&query=%24.score&label=OpenSSF&color=2da44e" alt="OpenSSF score"></a></td></tr>
+</table>
+
 ### 🎮 Browser games (plain JavaScript and canvas, no engine, no login)
 
 <table>
