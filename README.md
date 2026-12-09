@@ -11,16 +11,6 @@
 <table>
 <tr><th align="left" width="190">Project</th><th align="left" width="500">What it does</th><th width="140">Badges</th></tr>
 <tr><td colspan="3"><h3>🤖 Agent skills (Claude Code plugins)</h3></td></tr>
-<tr><td colspan="3">
-
-Install any skill (swap the name):
-
-```text
-/plugin marketplace add maumoya/adhd-status
-/plugin install adhd-status@adhd-status
-```
-
-</td></tr>
 <tr><td><a href="https://github.com/maumoya/adhd-status"><b>adhd&#8209;status</b></a></td><td>Say STATUS, get one tiny table and one next step. Eval <!--fact:adhd_eval_with-->0.96<!--/fact--> vs <!--fact:adhd_eval_without-->0.50<!--/fact--> without, <!--fact:adhd_spend_less-->35%<!--/fact--> less spend.</td><td align="center"><a href="https://github.com/maumoya/adhd-status/releases"><img src="https://img.shields.io/github/v/release/maumoya/adhd-status?label=release" alt="release"></a><br><br><a href="https://scorecard.dev/viewer/?uri=github.com/maumoya/adhd-status"><img src="https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fapi.securityscorecards.dev%2Fprojects%2Fgithub.com%2Fmaumoya%2Fadhd-status&query=%24.score&label=OpenSSF&color=2da44e" alt="OpenSSF score"></a></td></tr>
 <tr><td><a href="https://github.com/maumoya/resource-optimizer"><b>resource&#8209;optimizer</b></a></td><td>Frees disk, RAM and CPU on macOS/Linux; you approve every delete. Freed <!--fact:ro_freed-->21%<!--/fact--> of a real Mac disk (<!--fact:ro_freed_gb-->103.8 GB<!--/fact-->, <!--fact:ro_free_before-->4%<!--/fact--> → <!--fact:ro_free_after-->25%<!--/fact--> free), <!--fact:ro_approved-->100%<!--/fact--> approved.</td><td align="center"><a href="https://github.com/maumoya/resource-optimizer/releases"><img src="https://img.shields.io/github/v/release/maumoya/resource-optimizer?label=release" alt="release"></a><br><br><a href="https://scorecard.dev/viewer/?uri=github.com/maumoya/resource-optimizer"><img src="https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fapi.securityscorecards.dev%2Fprojects%2Fgithub.com%2Fmaumoya%2Fresource-optimizer&query=%24.score&label=OpenSSF&color=2da44e" alt="OpenSSF score"></a></td></tr>
 <tr><td><a href="https://github.com/maumoya/skill-forger-e2e"><b>skill&#8209;forger&#8209;e2e</b></a></td><td>Ships an agent skill end to end: scaffold, lint, evals, 0-100 readiness score, signed releases.</td><td align="center"><a href="https://github.com/maumoya/skill-forger-e2e/releases"><img src="https://img.shields.io/github/v/release/maumoya/skill-forger-e2e?label=release" alt="release"></a><br><br><a href="https://scorecard.dev/viewer/?uri=github.com/maumoya/skill-forger-e2e"><img src="https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fapi.securityscorecards.dev%2Fprojects%2Fgithub.com%2Fmaumoya%2Fskill-forger-e2e&query=%24.score&label=OpenSSF&color=2da44e" alt="OpenSSF score"></a></td></tr>
@@ -31,6 +21,16 @@ Install any skill (swap the name):
 <tr><td><a href="https://github.com/maumoya/skill-search"><b>skill&#8209;search</b></a></td><td>Finds the skill you already have before you add a new one. Search only, installs nothing. Eval pass 100% vs 67% without.</td><td align="center"><a href="https://github.com/maumoya/skill-search/releases"><img src="https://img.shields.io/github/v/release/maumoya/skill-search?label=release" alt="release"></a><br><br><a href="https://scorecard.dev/viewer/?uri=github.com/maumoya/skill-search"><img src="https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fapi.securityscorecards.dev%2Fprojects%2Fgithub.com%2Fmaumoya%2Fskill-search&query=%24.score&label=OpenSSF&color=2da44e" alt="OpenSSF score"></a></td></tr>
 <tr><td><a href="https://github.com/maumoya/PRO-Portfolio-DEV"><b>PRO&#8209;Portfolio&#8209;DEV</b></a><br><br><a href="https://maumoya.github.io/PRO-Portfolio-DEV/">▶&nbsp;Demo</a></td><td>Turns your GitHub repos into a live portfolio site from real facts: SEO, 10 languages, 8 themes. Lighthouse SEO 100.</td><td align="center"><a href="https://github.com/maumoya/PRO-Portfolio-DEV/releases"><img src="https://img.shields.io/github/v/release/maumoya/PRO-Portfolio-DEV?label=release" alt="release"></a><br><br><a href="https://scorecard.dev/viewer/?uri=github.com/maumoya/PRO-Portfolio-DEV"><img src="https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fapi.securityscorecards.dev%2Fprojects%2Fgithub.com%2Fmaumoya%2FPRO-Portfolio-DEV&query=%24.score&label=OpenSSF&color=2da44e" alt="OpenSSF score"></a></td></tr>
 <tr><td><a href="https://github.com/maumoya/SignalForge"><b>SignalForge</b></a></td><td>Finds videos that beat their creator's normal and tests title rules. Scored 6,855 videos in 293 s, offline.</td><td align="center"><a href="https://github.com/maumoya/SignalForge/releases"><img src="https://img.shields.io/github/v/release/maumoya/SignalForge?label=release" alt="release"></a><br><br><a href="https://scorecard.dev/viewer/?uri=github.com/maumoya/SignalForge"><img src="https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fapi.securityscorecards.dev%2Fprojects%2Fgithub.com%2Fmaumoya%2FSignalForge&query=%24.score&label=OpenSSF&color=2da44e" alt="OpenSSF score"></a></td></tr>
+<tr><td colspan="3">
+
+Install any skill (swap the name):
+
+```text
+/plugin marketplace add maumoya/adhd-status
+/plugin install adhd-status@adhd-status
+```
+
+</td></tr>
 <tr><td colspan="3"><h3>🧩 Plug-ins (browser extensions)</h3></td></tr>
 <tr><td colspan="3"><b>Need a plug-in built on top of a tool that already works?</b> Creative plug-in development: I find the gap in software your team already uses (CRM, ERP, support desk, portal) and add the missing feature as a small, tested, private-by-design extension.</td></tr>
 <tr><td><a href="https://github.com/maumoya/LKND-ghost-text"><b>LKND&#8209;Ghost&#8209;Text</b></a></td><td>A playful creativity exercise: a new feature on top of LinkedIn, messages that self-destruct into 💬💣💨. Shows the method, not a best practice. 73 tests, 0 network calls, no passwords.</td><td align="center"><a href="https://github.com/maumoya/LKND-ghost-text/releases"><img src="https://img.shields.io/github/v/release/maumoya/LKND-ghost-text?label=release" alt="release"></a><br><br><a href="https://scorecard.dev/viewer/?uri=github.com/maumoya/LKND-ghost-text"><img src="https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fapi.securityscorecards.dev%2Fprojects%2Fgithub.com%2Fmaumoya%2FLKND-ghost-text&query=%24.score&label=OpenSSF&color=2da44e" alt="OpenSSF score"></a></td></tr>
